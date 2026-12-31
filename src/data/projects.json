@@ -33,7 +33,6 @@
             "Vercel"
         ],
         "githubUrl": "https://github.com/NabhanRI",
-        "liveUrl": "https://shumi-mauve.vercel.app/",
         "image": "/asset/projects/shumi.png",
         "featured": true,
         "year": "2026",
@@ -75,7 +74,6 @@
             "Tailwind CSS"
         ],
         "githubUrl": "https://github.com/P2-HCK-97/doodly",
-        "liveUrl": "https://doodly-two.vercel.app/",
         "image": "/asset/projects/doodly.png",
         "featured": true,
         "year": "2026",
@@ -97,7 +95,6 @@
             "Cloudflare"
         ],
         "githubUrl": "https://github.com/NabhanRI/SaveBite-public",
-        "liveUrl": "https://savebite.nabh.web.id/",
         "image": "/asset/projects/save-bite.png",  
         "featured": true,
         "year": "2026",
